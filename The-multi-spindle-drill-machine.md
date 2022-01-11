@@ -11,3 +11,7 @@ The multi spindle drilling machine which can be widely used to drill products li
 5.spindle
 6.drill jigs
 7.feed mechanism
+
+|SL.no|components or parts used|working principle|
+        
+
