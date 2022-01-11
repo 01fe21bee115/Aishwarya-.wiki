@@ -14,3 +14,7 @@ The multi spindle drilling machine which can be widely used to drill products li
 
 |SL.no|electrical|mechanical|working principle|    
 |-----|----------|----------|-----------------|
+|1|electrical motor|drill chuck|
+|2|electrical box|drill bits|
+|3|on or off switch|working table|
+|4|rotor|hand wheel|
